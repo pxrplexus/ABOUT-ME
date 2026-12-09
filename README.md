@@ -1,182 +1,193 @@
-[ABOUT.md](https://github.com/user-attachments/files/36077615/ABOUT.md)
-<!--
-  FREQUENT // ABOUT
-  Anonymous developer showcase.
-  GitHub README-compatible Markdown + embedded image services.
-  No personal contact details or identifying information included.
--->
+[FREQUENT_ABOUT.md](https://github.com/user-attachments/files/36077702/FREQUENT_ABOUT.md)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,35:171717,75:3b1017,100:8f1d2c&height=230&section=header&text=FREQUENT&fontSize=72&fontColor=F4F4F5&fontAlignY=38&animation=fadeIn&desc=AN%20ONGOING%20EXPERIMENT&descSize=14&descAlignY=61" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=C4C4C8&center=true&vCenter=true&width=680&lines=Curiosity+is+the+starting+point.;Explore+the+unexpected.+Question+the+obvious.;Ideas+become+experiments.+Experiments+become+something.;No+single+category.+No+finished+destination." alt="Animated tagline" />
+</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08090d,45:17131b,100:701f2b&height=230&section=header&text=FREQUENT&fontSize=72&fontColor=F2F0F2&fontAlignY=38&desc=INDEPENDENT%20BUILDER%20%2F%20DIGITAL%20WORKSHOP&descAlignY=59&descSize=13&animation=fadeIn" width="100%" alt="FREQUENT — Independent builder / digital workshop" />
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20EXPLORING-8F1D2C?style=for-the-badge&labelColor=101012" alt="Always exploring" />
+  <img src="https://img.shields.io/badge/APPROACH-CURIOUS%20BY%20DEFAULT-252529?style=for-the-badge&labelColor=101012" alt="Curious by default" />
+  <img src="https://img.shields.io/badge/DIRECTION-OPEN--ENDED-252529?style=for-the-badge&labelColor=101012" alt="Open ended" />
+</p>
 
-  <br />
-
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=850&color=B7AEB5&center=true&vCenter=true&repeat=true&width=650&height=28&lines=BUILDING+SYSTEMS%2C+NOT+JUST+SCREENS.;EXPERIMENTING+BEYOND+THE+DEFAULT.;FUNCTION.+IDENTITY.+INTENTION.;ALWAYS+IN+THE+WORKSHOP." alt="Animated tagline" />
-
-  <br />
-
-  <img src="https://img.shields.io/badge/INDEPENDENT-BUILDER-18181b?style=flat-square&labelColor=0b0c10&color=702532" alt="Independent builder" />
-  <img src="https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-18181b?style=flat-square&labelColor=0b0c10&color=702532" alt="Actively building" />
-  <img src="https://img.shields.io/badge/APPROACH-EXPERIMENTAL-18181b?style=flat-square&labelColor=0b0c10&color=702532" alt="Experimental approach" />
-
-</div>
+<p align="center">
+  <b>NOT A RESUME. NOT A BOX TO FIT INTO.</b><br/>
+  <sub>A living showcase of ideas, interests, experiments, and things worth making.</sub>
+</p>
 
 ---
 
-## `01` / THE OVERVIEW
+## `00` — THE PREMISE
 
-A digital workshop for concepts that deserve to become real systems.
+This space is a snapshot of an ongoing process: **looking closer, asking better questions, exploring possibilities, and turning interesting ideas into something tangible.**
 
-The focus is on **interactive experiences, game systems, custom software, interface engineering, and experimentation**. The goal is not to follow a template. It is to understand how something should work, build the structure behind it, and give it a distinct identity.
+The subject can change. The curiosity stays.
 
-> **Function first. Identity always.**
+Technology, design, creative work, interactive experiences, digital tools, systems, visual experiments, problem-solving, and unexpected side quests can all share the same workspace. The common thread is not a job title or a single discipline. It is the desire to understand how things work—and discover what else they could become.
+
+---
+
+## `01` — THE FIELD OF VIEW
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">⌘ EXPLORE</h3>
+      <p align="center"><sub>Follow the question.</sub></p>
+      New ideas, unfamiliar subjects, unusual references, overlooked details, and possibilities outside the obvious path.
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">✳ EXPERIMENT</h3>
+      <p align="center"><sub>Make the idea tangible.</sub></p>
+      Prototypes, creative tests, workflows, interfaces, concepts, tools, and different ways of approaching a problem.
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">↗ REFINE</h3>
+      <p align="center"><sub>Make it make sense.</sub></p>
+      Iteration, detail, usability, performance, presentation, and the small decisions that turn an attempt into a result.
+    </td>
+  </tr>
+</table>
+
+## `02` — AREAS OF CURIOSITY
+
+<details open>
+  <summary><b>Technology & digital environments</b></summary>
+  <br/>
+  Software, emerging tools, systems, automation, computing, and the ways technology changes what is possible.
+</details>
 
 <details>
-<summary><strong>OPEN / CORE DIRECTIVE</strong></summary>
+  <summary><b>Design & visual language</b></summary>
+  <br/>
+  Interfaces, typography, motion, composition, interaction, atmosphere, and the experience behind the appearance.
+</details>
 
-```yaml
-identity: FREQUENT
-operation: independent_creation
-state: constantly_evolving
-priorities:
-  - purposeful engineering
-  - modular systems
-  - deliberate interface design
-  - performance-aware implementation
-  - experimentation and iteration
-rule: "Build with intention. Refine without losing the idea."
-```
+<details>
+  <summary><b>Creative exploration</b></summary>
+  <br/>
+  Concepts, digital media, sound, visual experiments, world-building, storytelling, and unconventional combinations of ideas.
+</details>
 
+<details>
+  <summary><b>Systems & problem-solving</b></summary>
+  <br/>
+  Understanding complex things, finding simpler approaches, connecting separate pieces, testing assumptions, and improving how something works.
+</details>
+
+<details>
+  <summary><b>Anything that refuses a category</b></summary>
+  <br/>
+  Not every interesting project needs a label. Some things are worth exploring simply because they have not been explored yet.
 </details>
 
 ---
 
-## `02` / THE WORKBENCH
+## `03` — THE PROCESS
+
+<p align="center">
+  <code>OBSERVE</code> &nbsp; → &nbsp;
+  <code>QUESTION</code> &nbsp; → &nbsp;
+  <code>EXPLORE</code> &nbsp; → &nbsp;
+  <code>EXPERIMENT</code> &nbsp; → &nbsp;
+  <code>REFINE</code> &nbsp; → &nbsp;
+  <code>REPEAT</code>
+</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 — GAME SYSTEMS</h3>
-      Designing interactive worlds, gameplay mechanics, simulation logic, NPC behavior, and systems that respond to the player's actions.
+      **01 / Find the interesting part**
+
+      Start with a question, a friction point, an idea, or something that could be better.
     </td>
     <td width="50%" valign="top">
-      <h3>02 — SOFTWARE & TOOLS</h3>
-      Exploring custom desktop tools, launchers, workflow utilities, modular architecture, and software that improves how other software is used.
+      **02 / Understand the moving pieces**
+
+      Look at the context, constraints, details, and what already exists before rushing into a solution.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 — INTERFACE ENGINEERING</h3>
-      Building clean, responsive interfaces with considered typography, restrained visual language, motion, and clear interaction design.
+      **03 / Try something**
+
+      Build a small proof, test a direction, compare approaches, and learn from what happens.
     </td>
     <td width="50%" valign="top">
-      <h3>04 — EXPERIMENTAL TECH</h3>
-      Prototyping unusual ideas, testing technical boundaries, connecting systems, and turning rough concepts into working experiments.
+      **04 / Make it hold up**
+
+      Revisit the weak points. Improve the experience. Keep what works. Remove what does not.
     </td>
   </tr>
 </table>
 
 ---
 
-## `03` / DESIGN LANGUAGE
-
-<div align="center">
+## `04` — OPERATING PRINCIPLES
 
 | PRINCIPLE | WHAT IT MEANS |
-|:---|:---|
-| **Clarity** | Every element should have a reason to exist. |
-| **Identity** | A tool should feel considered, not assembled from defaults. |
-| **Performance** | Visual ambition should not create unnecessary overhead. |
-| **Modularity** | Systems should be understandable, replaceable, and extendable. |
-| **Iteration** | Test the real behavior. Fix the actual problem. Preserve what works. |
+|:--|:--|
+| **Curiosity** | Stay interested. Keep asking why. |
+| **Clarity** | Make the complicated easier to understand. |
+| **Function** | Substance matters as much as presentation. |
+| **Originality** | Explore beyond the first familiar solution. |
+| **Iteration** | Treat the first attempt as information, not a final answer. |
+| **Restraint** | Every detail should have a reason to be there. |
 
-</div>
-
-### Visual direction
-
-`DARK / RESTRAINED / TECHNICAL / ATMOSPHERIC / PURPOSEFUL`
-
-The preferred visual language leans toward deep neutrals, muted crimson accents, precise spacing, understated motion, and interfaces that prioritize information over decoration.
+> The goal is not to fit more things into a label. The goal is to keep making room for better questions.
 
 ---
 
-## `04` / CURRENT EXPERIMENTS
+## `05` — WHAT LIVES HERE
 
-A rotating set of areas under active exploration. These are themes of work, not claims of finished products.
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>◈</h3>
+      **PROJECTS**
+      <br/><sub>Things being made</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>⌁</h3>
+      **EXPERIMENTS**
+      <br/><sub>Things being tested</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>▤</h3>
+      **NOTES**
+      <br/><sub>Things being learned</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>✳</h3>
+      **ODDMENTS**
+      <br/><sub>Things that don't fit</sub>
+    </td>
+  </tr>
+</table>
 
-<details open>
-<summary><strong>SIMULATION & GAMEPLAY</strong></summary>
-
-- Modular NPC behavior and world simulation
-- Reactive environments and systemic gameplay
-- Interaction, memory, schedules, and consequence-driven design
-
-</details>
-
-<details>
-<summary><strong>DESKTOP & DEVELOPER TOOLS</strong></summary>
-
-- Custom application and launcher concepts
-- Mod discovery and management workflows
-- Lightweight interfaces and configurable experiences
-
-</details>
-
-<details>
-<summary><strong>VISUAL & INTERACTION EXPERIMENTS</strong></summary>
-
-- Animated interface elements
-- Layered visual compositions and parallax-inspired depth
-- Motion that supports the interface instead of distracting from it
-
-</details>
+Some work will be polished. Some will be rough. Some ideas will evolve, some will be discarded, and some will lead somewhere unexpected. This is an archive of the process—not a claim that every experiment becomes a finished product.
 
 ---
 
-## `05` / BUILD PROCESS
+## `06` — CURRENT TRANSMISSION
 
-```text
-01  OBSERVE       Identify the real problem.
-02  DESIGN         Define the system before decorating it.
-03  ARCHITECT      Separate responsibilities and keep modules clear.
-04  IMPLEMENT      Build the smallest complete working version.
-05  TEST           Verify behavior under real conditions.
-06  REFINE         Improve without breaking what already works.
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/MODE-EXPLORATION-8F1D2C?style=flat-square&labelColor=101012" />
+  <img src="https://img.shields.io/badge/OUTPUT-EVOLVING-252529?style=flat-square&labelColor=101012" />
+  <img src="https://img.shields.io/badge/ENDPOINT-UNDEFINED-252529?style=flat-square&labelColor=101012" />
+</p>
 
-<blockquote>
-  A prototype proves an idea can work. Engineering makes it dependable.
-</blockquote>
+<p align="center">
+  <i>Always in progress. Intentionally open-ended.</i>
+</p>
 
----
+<p align="center">
+  <sub>FREQUENT — A WORK IN PROGRESS, BY DESIGN.</sub>
+</p>
 
-## `06` / THE RULES
-
-- No complexity without a reason.
-- No visual effect that damages usability.
-- No broad rewrite when a focused correction will do.
-- No performance sacrifice just to chase appearance.
-- No feature is finished until its behavior has been tested.
-
----
-
-## `07` / SYSTEM SIGN-OFF
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/IDEAS-UNRESTRICTED-111318?style=for-the-badge&labelColor=090a0e&color=702532" alt="Ideas unrestricted" />
-  <img src="https://img.shields.io/badge/WORK-IN%20PROGRESS-111318?style=for-the-badge&labelColor=090a0e&color=702532" alt="Work in progress" />
-  <img src="https://img.shields.io/badge/DEFAULTS-QUESTIONED-111318?style=for-the-badge&labelColor=090a0e&color=702532" alt="Defaults questioned" />
-
-  <br /><br />
-
-  <sub>FREQUENT // INDEPENDENT DIGITAL WORKSHOP</sub>
-  <br />
-  <sub>NOT A FINISHED PRODUCT. NOT A FIXED DIRECTION. ALWAYS UNDER CONSTRUCTION.</sub>
-
-  <br />
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:701f2b,55:17131b,100:08090d&height=115&section=footer" width="100%" alt="Decorative footer" />
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8f1d2c,45:3b1017,100:050505&height=120&section=footer" width="100%" />
+</p>
